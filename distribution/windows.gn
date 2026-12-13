@@ -1,0 +1,6 @@
+proprietary_codecs=false
+ffmpeg_branding="Chromium"
+enable_widevine=false
+enable_platform_hevc=false
+enable_hevc_parser_and_hw_decoder=false
+generate_about_credits=true

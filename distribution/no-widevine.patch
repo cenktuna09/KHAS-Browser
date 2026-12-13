@@ -1,0 +1,13 @@
+diff --git a/browser/brave_local_state_prefs.cc b/browser/brave_local_state_prefs.cc
+--- a/browser/brave_local_state_prefs.cc
++++ b/browser/brave_local_state_prefs.cc
+@@ -232,6 +232,9 @@
+ 
+ #if BUILDFLAG(ENABLE_WIDEVINE)
+   RegisterWidevineLocalstatePrefs(registry);
++#elif BUILDFLAG(IS_WIN)
++  // Renderer and metrics observers also read this pref in builds without CDM.
++  registry->RegisterBooleanPref(kWidevineEnabled, false);
+ #endif
+ 
+ #if BUILDFLAG(ENABLE_BRAVE_WALLET)

@@ -11,11 +11,15 @@ const kind=process.argv[2]
 assert(['Component','Baseline','KHAS','fixture'].includes(kind))
 const fixture=kind==='fixture'
 const fallback=process.argv.includes('--fallback')
-const exe=fixture?'C:/Program Files/Google/Chrome/Application/chrome.exe':resolve('D:/KHASBuild/src/out',fallback?'Component':kind,'brave.exe')
+const portable=process.argv.includes('--portable')
+if(portable)assert(kind==='KHAS')
+const exe=portable?resolve('out/verification/KHAS-Browser-0.1.1-Windows-x64/Browser/brave.exe'):
+  fixture?'C:/Program Files/Google/Chrome/Application/chrome.exe':resolve('D:/KHASBuild/src/out',fallback?'Component':kind,'brave.exe')
 if(fallback)assert(kind==='KHAS' && !existsSync(join(dirname(exe),'khas','flyhigh.dll')))
 assert(existsSync(exe),'Missing build '+exe)
 const root=resolve('profiles')
 await mkdir(root,{recursive:true})
+await mkdir('results',{recursive:true})
 assert.equal(realpathSync.native(root).toLowerCase(),root.toLowerCase())
 const profile=await mkdtemp(join(root,kind+'-'))
 const args=['--user-data-dir='+profile,'--remote-debugging-pipe','--no-first-run','--no-default-browser-check','about:blank']
@@ -76,6 +80,18 @@ try {
   evidence.sha256=hash.digest('hex')
   evidence.kind=kind
   evidence.timestamp=new Date().toISOString()
+  if(portable){
+    await send('Page.navigate',{url:'chrome://credits/'},sessionId)
+    for(let i=0;i<60;i++){
+      await delay(250)
+      const {result}=await send('Runtime.evaluate',{returnByValue:true,expression:
+        'document.querySelectorAll(".product").length'},sessionId)
+      evidence.credits=result.value
+      if(evidence.credits>700)break
+    }
+    assert(evidence.credits>700,'Missing third-party credits')
+    console.log(evidence.credits,'credit entries')
+  }
   if(kind==='KHAS' && process.argv.includes('--panel')){
     const {testPanel}=await import('./panel-test.mjs')
     await testPanel({send,sessionId,targetId,delay})

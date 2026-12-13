@@ -1,0 +1,45 @@
+KHAS Browser 0.1.1 alpha | Windows x64
+Independent, unsigned research software. No warranty. No automatic security
+updates. Use only for testing with an isolated profile. Do not use for private
+accounts or sensitive browsing.
+
+Source and rebuild instructions
+https://github.com/cenktuna09/KHAS-Browser/tree/v0.1.1-alpha
+https://github.com/cenktuna09/KHAS-Browser/releases/tag/v0.1.1-alpha
+
+The source release includes the launcher, all KHAS changes in khas.patch,
+and build instructions. Original KHAS sources and modifications of MPL files
+are available under MPL 2.0. See LICENSE and NOTICE.md. Retain notices when
+redistributing. No rights to third-party trademarks are granted.
+
+Brave Core v1.101.63 (MPL 2.0)
+https://github.com/brave/brave-core/tree/c144fb58e523f3bc40fc4c79ab9b306fc0416063
+Apply khas.patch and distribution/no-widevine.patch to that exact base.
+The upstream Brave patches
+for Chromium are in its patches directory.
+
+Chromium 159.0.8154.59
+https://chromium.googlesource.com/chromium/src/+/feb46ee808abee961e9321277b70b55697d3f8ad/
+See Chromium-BSD.txt and ThirdParty.html for the license texts and copyright
+notices. The browser also includes these credits at brave://credits.
+Not all components listed by the credits generator ship on Windows.
+
+This software uses FFmpeg under LGPL 2.1 or later. The corresponding FFmpeg
+source (Chromium revision 50888952b9399d6f95316f19916d1a8ba31765d5 plus
+Brave changes), Blink, libusb and Hunspell sources are available in
+KHAS-Library-Sources-0.1.1.zip on the same release page. See COPYING.LGPLv2.1.
+The build uses the Chromium FFmpeg configuration, no GPL or nonfree options,
+and replaceable DLLs. You may modify, relink, and debug these libraries,
+including reverse engineering for debugging your modifications, as permitted
+by their licenses. No additional restrictions are imposed by this distribution.
+
+FlyHigh Engine 0.21.0 by getflyhigh
+https://github.com/getflyhigh/flyhigh-engine/releases/tag/v0.21.0
+The C interface header is Apache-2.0. No FlyHigh runtime, DXC package or
+model weights are bundled. If selected, the launcher downloads the original
+Windows package from upstream, verifies SHA-256 and extracts selected files
+under Browser/khas with their licenses. The unmodified pretrained weights
+are CC BY-NC 4.0 for noncommercial use. Commercial use requires separate
+permission. https://creativecommons.org/licenses/by-nc/4.0/
+The optional DXC components are subject to their own terms for Windows.
+This release is not sponsored by Brave, Chromium or FlyHigh.

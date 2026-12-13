@@ -12,7 +12,7 @@ jobs:
       - run: |
           g++ -std=c++20 -Wall -Wextra -DKHAS_PORTABLE native/test.cc -o /tmp/khas-test
           /tmp/khas-test
-          python3 -m py_compile *.py
+          python3 -m py_compile *.py distribution/*.py
           for file in *.js *.mjs; do node --check "$file"; done
           git apply --numstat khas.patch
           python3 check.py

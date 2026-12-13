@@ -7,9 +7,17 @@
 
 An experimental Windows x64 browser that generates intermediate frames for video and interactive Three.js content. A native Brave Core patch connects the Leo side panel to FlyHigh through Mojo. No browser extension is required.
 
-**Source preview · v0.1.0-alpha** · [Build on Windows](BUILD.md) · [Research notes](docs/RESEARCH.md) · [Licenses](NOTICE.md)
+**[Download the Windows x64 preview](https://github.com/cenktuna09/KHAS-Browser/releases/tag/v0.1.1-alpha)** · [Build on Windows](BUILD.md) · [Research notes](docs/RESEARCH.md) · [Licenses](NOTICE.md)
 
 This independent research project targets one pinned browser revision. Use an isolated test profile. It does not receive automatic browser security updates.
+
+## Run on Windows
+
+Download **KHAS-Browser-0.1.1-Windows-x64.zip** from Releases. Verify it against SHA256SUMS.txt, extract the whole folder and run **KHAS Browser.exe**. No Node.js, Python, browser extensions or compiler are needed to run the ZIP. Windows 10/11 x64, .NET Framework 4.8 and the [Visual C++ x64 runtime](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist) are required.
+
+The unsigned launcher offers a one-time download from FlyHigh. Choose **Yes** only for eligible noncommercial use. Choose **No** to browse without the engine. You can retry with **Enable Engine.cmd** after closing KHAS. The launcher uses a dedicated profile under %LOCALAPPDATA%\KHAS Browser\Preview. The preview disables Widevine and proprietary codecs. Some videos will not play. Keep Windows security protections enabled.
+
+Use the welcome page to open the YouTube sample. The standalone local test lab is available from source. See [Windows packaging](distribution/BUILD.md) and [library source availability](distribution/SOURCES.txt).
 
 ## What you can try
 
@@ -18,7 +26,7 @@ This independent research project targets one pinned browser revision. Use an is
 - Steer a ball through collisions while the original simulation keeps running.
 - Return to the original image by turning the engine off. Changing tabs also stops processing.
 
-After the [native build](BUILD.md), start **KHAS.cmd**, play the local clip and press **Ctrl+Shift+K**. Expand **KHAS Engine**. Choose **2×**, **Anime 30 FPS** or **Adaptif**. Press **Performans** for measurements and **Kapat** to stop.
+Play a supported video and press **Ctrl+Shift+K**. Expand **KHAS Engine**. Choose **2×**, **Anime 30 FPS** or **Adaptif**. Press **Performans** for measurements and **Kapat** to stop. For the [developer build](BUILD.md), start **KHAS.cmd** to open the local clip.
 
 The current panel is in Turkish. Its local input recognizes two exact commands, “Bu sekmede 30 FPS anime modunu aç” and “Bu sekmedeki oynatma performansını açıkla”. They set the mode and explain current performance respectively. They use deterministic local handlers and require no model key. Normal Leo conversations remain a separate feature.
 

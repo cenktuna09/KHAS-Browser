@@ -14,4 +14,6 @@ The FlyHigh model files are absent from this repository. The upstream [weight te
 
 [Framegen](https://github.com/MONZikWasTaken/Framegen) was a design reference. No Framegen extension, model or code is distributed here. External videos remain with their respective owners.
 
+The Windows preview includes dynamically linked FFmpeg under LGPL 2.1 or later. Library sources are distributed with the release as a separate ZIP. See [binary notices and source locations](distribution/SOURCES.txt). The optional FlyHigh runtime is downloaded directly from its publisher only after explicit opt-in.
+
 KHAS Browser is independent of Brave Software, Chromium, FlyHigh and their maintainers. Names and trademarks belong to their owners. No affiliation or endorsement is implied.
