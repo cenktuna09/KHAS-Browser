@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 245" role="img" aria-label="Successful compositor feedback per second for video and Three.js">
+<rect width="760" height="245" fill="#101d36" rx="16"/>
+<g font-family="system-ui,sans-serif" fill="#eff6ff" font-size="15"><text x="26" y="36" font-weight="bold" font-size="19">Compositor feedback per second</text>
+<text x="26" y="63">14 FPS input · RTX 5070 Ti · one short run per mode</text>
+<text x="510" y="36" fill="#54edca">● Video</text><text x="610" y="36" fill="#ff9050">● Three.js</text>
+<g transform="translate(0 88)"><text x="26" y="21">Fixed 2×</text><rect x="146" width="474.29999999999995" height="13" fill="#54edca"/><rect x="146" y="18" width="470.9" height="13" fill="#ff9050"/><text x="630.3" y="12">27.9</text><text x="626.9" y="30">27.7</text></g>
+<g transform="translate(0 138)"><text x="26" y="21">Anime 30</text><rect x="146" width="504.9" height="13" fill="#54edca"/><rect x="146" y="18" width="496.4" height="13" fill="#ff9050"/><text x="660.9" y="12">29.7</text><text x="652.4" y="30">29.2</text></g>
+<g transform="translate(0 188)"><text x="26" y="21">Adaptive</text><rect x="146" width="470.9" height="13" fill="#54edca"/><rect x="146" y="18" width="472.6" height="13" fill="#ff9050"/><text x="626.9" y="12">27.7</text><text x="628.6" y="30">27.8</text></g>
+</g></svg>

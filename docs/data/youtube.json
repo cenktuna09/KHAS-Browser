@@ -1,0 +1,75 @@
+{
+  "viewport": [
+    630,
+    631,
+    1
+  ],
+  "before": {
+    "t": 2.48254,
+    "paused": false,
+    "drm": false,
+    "duration": 634.601,
+    "frames": 78,
+    "ad": false,
+    "audio": true,
+    "full": false
+  },
+  "clock": {
+    "n": 240,
+    "p50": 17.592000000000553,
+    "p95": 22.878999999999905,
+    "start": 64.12700000000041,
+    "end": 8.75
+  },
+  "double": "Kaynak 32.0 FPS, üretim 31.8 FPS, ara kare 25.7 FPS, çizim isteği 51.9 FPS, sunum 49.0 FPS. Aralık p50/p95 20.8/34.8 ms, kare yaşı 59.1/74.6 ms. GPU ortalaması 0.96 ms. Ara kareler hareketi yumuşatırken bir kaynak kare kadar gecikme ekleyebilir.",
+  "playing": {
+    "t": 11.654398,
+    "paused": false,
+    "drm": false,
+    "duration": 634.601,
+    "frames": 353,
+    "ad": false,
+    "audio": true,
+    "full": false
+  },
+  "paused": {
+    "t": 11.655543,
+    "paused": true,
+    "drm": false,
+    "duration": 634.601,
+    "frames": 353,
+    "ad": false,
+    "audio": true,
+    "full": false
+  },
+  "pauseReport": "Kaynak 29.8 FPS, üretim 29.7 FPS, ara kare 24.2 FPS, çizim isteği 48.8 FPS, sunum 46.1 FPS. Aralık p50/p95 20.8/41.7 ms, kare yaşı 59.4/88.3 ms. GPU ortalaması 0.95 ms. Ara kareler hareketi yumuşatırken bir kaynak kare kadar gecikme ekleyebilir.",
+  "seek": {
+    "t": 26.655543,
+    "paused": true,
+    "drm": false,
+    "duration": 634.601,
+    "frames": 425,
+    "ad": false,
+    "audio": true,
+    "full": false
+  },
+  "full": {
+    "t": 32.907675,
+    "paused": false,
+    "drm": false,
+    "duration": 634.601,
+    "frames": 613,
+    "ad": false,
+    "audio": true,
+    "full": true
+  },
+  "fsChanges": [
+    [
+      true,
+      18312.90000000596
+    ]
+  ],
+  "fullReport": "Kaynak 24.4 FPS, üretim 24.2 FPS, ara kare 19.7 FPS, çizim isteği 39.6 FPS, sunum 33.9 FPS. Aralık p50/p95 20.8/55.5 ms, kare yaşı 62.2/96.1 ms. GPU ortalaması 1.05 ms. Ara kareler hareketi yumuşatırken bir kaynak kare kadar gecikme ekleyebilir.",
+  "beforeSwitch": "Kaynak 32.6 FPS, üretim 32.3 FPS, ara kare 27.7 FPS, çizim isteği 56.1 FPS, sunum 54.6 FPS. Aralık p50/p95 13.9/34.7 ms, kare yaşı 59.1/73.5 ms. GPU ortalaması 0.91 ms. Ara kareler hareketi yumuşatırken bir kaynak kare kadar gecikme ekleyebilir.",
+  "returnReport": "Kapalı"
+}

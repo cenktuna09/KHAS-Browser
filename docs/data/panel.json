@@ -1,0 +1,14 @@
+{
+  "viewport": [
+    630,
+    631,
+    1
+  ],
+  "unknown": "Komut tanınmadı",
+  "initial": "Kapalı",
+  "offFPS": 13.79768930263486,
+  "double": "Kaynak 14.1 FPS, üretim 14.0 FPS, ara kare 14.0 FPS, çizim isteği 28.0 FPS, sunum 27.9 FPS. Aralık p50/p95 34.7/62.4 ms, kare yaşı 97.5/115.0 ms. GPU ortalaması 1.04 ms. Ara kareler hareketi yumuşatırken bir kaynak kare kadar gecikme ekleyebilir.",
+  "anime30": "Kaynak 14.0 FPS, üretim 29.7 FPS, ara kare 29.7 FPS, çizim isteği 29.7 FPS, sunum 29.7 FPS. Aralık p50/p95 34.7/55.6 ms, kare yaşı 98.9/112.8 ms. GPU ortalaması 0.97 ms. Ara kareler hareketi yumuşatırken bir kaynak kare kadar gecikme ekleyebilir.",
+  "adaptive": "Kaynak 14.1 FPS, üretim 14.0 FPS, ara kare 13.8 FPS, çizim isteği 27.7 FPS, sunum 27.7 FPS. Aralık p50/p95 34.7/55.8 ms, kare yaşı 97.3/114.3 ms. GPU ortalaması 1.08 ms. Ara kareler hareketi yumuşatırken bir kaynak kare kadar gecikme ekleyebilir.",
+  "off": "Kapalı"
+}

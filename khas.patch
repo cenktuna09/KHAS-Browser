@@ -1,0 +1,2305 @@
+diff --git a/app/brave_strings.grd b/app/brave_strings.grd
+index 2bb40da60..1c6f21af6 100644
+--- a/app/brave_strings.grd
++++ b/app/brave_strings.grd
+@@ -293,10 +293,10 @@ If you update this file, be sure also to update google_chrome_strings.grd. -->
+         </then>
+         <else>
+           <message name="IDS_PRODUCT_NAME" desc="The Brave application name" translateable="false">
+-            Brave
++            KHAS Browser
+           </message>
+           <message name="IDS_SHORT_PRODUCT_NAME" desc="The Brave application short name." translateable="false">
+-            Brave
++            KHAS
+           </message>
+         </else>
+       </if>
+@@ -459,8 +459,8 @@ New bookmarks can’t be saved in your account until you delete some. If you sig
+             </message>
+           </then>
+           <else>
+-            <message name="IDS_BROWSER_WINDOW_TITLE_FORMAT" desc="The format for titles displayed in tabs and popup windows">
+-              <ph name="PAGE_TITLE">$1<ex>Brave</ex></ph> - Brave
++            <message name="IDS_BROWSER_WINDOW_TITLE_FORMAT" desc="The format for titles displayed in tabs and popup windows" translateable="false">
++              <ph name="PAGE_TITLE">$1<ex>KHAS</ex></ph> - KHAS Browser
+             </message>
+           </else>
+         </if>
+diff --git a/app/theme/brave/BRANDING b/app/theme/brave/BRANDING
+index 6cd0a54cd..a89323bde 100644
+--- a/app/theme/brave/BRANDING
++++ b/app/theme/brave/BRANDING
+@@ -1,7 +1,7 @@
+ COMPANY_FULLNAME=Brave Software, Inc.
+ COMPANY_SHORTNAME=Brave Software
+-PRODUCT_FULLNAME=Brave Browser
+-PRODUCT_SHORTNAME=Brave
++PRODUCT_FULLNAME=KHAS Browser
++PRODUCT_SHORTNAME=KHAS
+ PRODUCT_INSTALLER_FULLNAME=Brave Installer
+ PRODUCT_INSTALLER_SHORTNAME=Brave Installer
+ COPYRIGHT=Copyright 2016 The Brave Authors. All rights reserved.
+diff --git a/app/theme/brave/BRANDING.development b/app/theme/brave/BRANDING.development
+index 5c0c8b1da..24e69d53d 100644
+--- a/app/theme/brave/BRANDING.development
++++ b/app/theme/brave/BRANDING.development
+@@ -1,7 +1,7 @@
+ COMPANY_FULLNAME=Brave Software, Inc.
+ COMPANY_SHORTNAME=Brave Software
+-PRODUCT_FULLNAME=Brave Browser Development
+-PRODUCT_SHORTNAME=Brave Development
++PRODUCT_FULLNAME=KHAS Browser
++PRODUCT_SHORTNAME=KHAS
+ PRODUCT_INSTALLER_FULLNAME=Brave Installer
+ PRODUCT_INSTALLER_SHORTNAME=Brave Installer
+ COPYRIGHT=Copyright 2016 The Brave Authors. All rights reserved.
+diff --git a/app/theme/brave/win/brave_development.ico b/app/theme/brave/win/brave_development.ico
+index 32a861902232c71ca6b8dffff633e805ab4e9e62..732b5a3bcf5fd22dd5b8bc024e8ca4a46bc4fdd8 100644
+GIT binary patch
+literal 27380
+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
+z#+|bc9O%0Aj+%x|GflYncVs6!6vQ8s)}&iA*b^H1{YJ{8T3zO{zzp3%F<K!ps+T5F
+z2UNsEiKm&+Qg_Fh@Yg25zC`lI4M`Me$C;n5f;Z#xx%gJ<zP*srsYeV9(}q9^M|^{*
+z4IRBRr9JM-6M13vX#u<meyw{Y#Z&)DCxP~l6|~Aqx}i1iQsRG~2UR*ep6s<}W_mu|
+z?$z)iRlx0dSo|`}I<BS59*(1PyOzhk(5I~7iCz@u1~a~UxKAQJ&x(HAy!*97dQPnF
+z(6v8PK&$TClnwP)?ND%5t_{X+{_Du}LDt61*UPXe#YeK#BO$Wr<+Rp?o;dF5`i%@%
+zMR&_cH8$j^L35`UFNKU%L>BxG+z=IhijVerKl?pq0*8KFU11ox)Ou~o@v|!3e7w%i
+z9g&`9vYJ12`?WgpaZ4#)Z*!1jO-}=(W2Yl&!7y<*7n;l8#{pFlQ9~+Tcbnw!J5V?J
+zUNp*%`5>Il!X25x5vQTY@pTupRTV_9Z*Pk8HaPmz)BF2erOtdWlFIq<qeI~;@-Ldm
+z)ZO0N({6dDLQJB7>LHQ6O{~6BY!jw7bs=B#AyedjMa_^pnSoq%XI253xRG*JtxFWI
+zcZn;E5yBuT(0T~8#>SO?&k^)HPD04DZ><h@(RN^lY|C2_H{gDv!<c*?8((Ex=MpX9
+z=+CE_9X^A!le(m5a4&p?9&hRB>duyP)}0oDM#~?1dgQyxI;d8|!XGERO*?n;MtOIA
+z=(l<7H+6Klw9h??b7Qj^*hS9CBtM8(QY<Ff;``F6f@!kpgGA4xD+knCG^|Zf->4By
+zdGE_loz5O@4p;HOK|#doM618K(aYpDd0+|@r|ILzf3|br5&S0+plH+78}*$R36DS$
+z5R2p=Hlo&u6%p~S?0yYc>n%?FE1_t~H9S?o?-3szz5ir%Sp$BAyXrD%f<zwUEhIUe
+zueeS+Cg7J({Aiu$5FqWZ&yl<MpsjzG`k%4Qm(Nzb=1MzKX{lm$-b;MPA81^TC0wCp
+zA10qykqwu7BNj#n0gN!9h6Uk79S)|bM-aUha3j%G$DJ0^q{M2a8Z-P6VLBYCJIg?8
+zah9B#Hxwm3{z8Txm|}{#SlI-2&PiY8ITifb+|`RIUd~GT8N})}M7?~dD;ZLnRYttq
+z;xeb8bLWuGiei&{T%zWc+&2zJz|T?s<d92uzly>^Vdq*4I#wH*WS!qOBERR?nr4X6
+zmqfWsE5{7s=fMWTFqAVkD1yq#Th|wtBD;tza`zK6KS~H>z1Mj@NX<Hu5qPTIAP1AW
+zfI<2D1I^-7G>GieIQY??lxkf__^D-fZ%UJOP4r?NyQ-i(b;6?@2~*a+wpXmxnZmm6
+z%lr}ivL|3Jd`4L9wq7;;ZuLr;Ph<`GlQhcQ&j?c(0P%-96ZowO{>v(@Fr1naplodD
+zalfMAXFhFtr;ue?n5!a|Fjy$mBR5FF{5Er-!F`}0PsQ@(5iNgU787SxePs_zo8QHH
+zN6wd^D!#X;XWQ&2*{<nPn4RLWRPoDeU9}%{BiNA}Ab8RIHl2*3w)SZGp~DxdiM9%?
+z%SwHpYm}nWot14EJ0|AscZ*Fd<xTf5nE_-S9Yf0=(}ZY>&7Je#J|WNHM@egd+|K7D
+kIbJGD@5}TL2s!TkZ(j!T4S1FreAwbB?QrD$f47_bA3Jw7*8l(j
+
+literal 29045
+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
+
+diff --git a/browser/ui/webui/ai_chat/BUILD.gn b/browser/ui/webui/ai_chat/BUILD.gn
+index 032cf31a9..cb17db081 100644
+--- a/browser/ui/webui/ai_chat/BUILD.gn
++++ b/browser/ui/webui/ai_chat/BUILD.gn
+@@ -26,6 +26,17 @@ source_set("ai_chat") {
+     "workspace_folder_chooser.h",
+   ]
+ 
++  if (is_win) {
++    sources += [
++      "khas/engine.h",
++      "khas/engine.cc",
++      "khas/cadence.h",
++      "khas/presentation.h",
++      "khas/presentation.cc",
++      "khas/flyhigh.h",
++    ]
++  }
++
+   public_deps = [
+     "//chrome/browser/ui/webui/top_chrome",
+     "//ui/shell_dialogs",
+@@ -78,6 +89,17 @@ source_set("ai_chat") {
+     "//ui/webui",
+   ]
+ 
++  if (is_win) {
++    deps += [
++      "//base",
++      "//components/viz/common",
++      "//skia",
++      "//ui/aura",
++      "//ui/compositor",
++      "//ui/gfx",
++    ]
++  }
++
+   if (!is_android) {
+     deps += [
+       "//chrome/browser/ui:chrome_pages",
+diff --git a/browser/ui/webui/ai_chat/ai_chat_ui_page_handler.cc b/browser/ui/webui/ai_chat/ai_chat_ui_page_handler.cc
+index a320eea54..daddf707d 100644
+--- a/browser/ui/webui/ai_chat/ai_chat_ui_page_handler.cc
++++ b/browser/ui/webui/ai_chat/ai_chat_ui_page_handler.cc
+@@ -12,6 +12,9 @@
+ #include <utility>
+ #include <vector>
+ 
++#if BUILDFLAG(IS_WIN)
++#include "brave/browser/ui/webui/ai_chat/khas/presentation.h"
++#endif
+ #include "base/barrier_callback.h"
+ #include "base/check.h"
+ #include "base/containers/span.h"
+@@ -272,6 +275,32 @@ void AIChatUIPageHandler::HandleVoiceRecognition(
+ #endif
+ }
+ 
++void AIChatUIPageHandler::KhasPlayback(const std::string& action,
++                                       KhasPlaybackCallback callback) {
++  std::string report = "Etkin sekme desteklenmiyor";
++#if BUILDFLAG(IS_WIN)
++  if (action == "off") {
++    khas_.reset();
++    report = "Kapalı";
++  } else if (active_chat_tab_helper_ && !profile_->IsOffTheRecord() &&
++             owner_web_contents_->GetVisibility() == content::Visibility::VISIBLE) {
++    auto* tab = &active_chat_tab_helper_->GetWebContents();
++    if (tab->GetBrowserContext() == profile_ && khas::Eligible(tab)) {
++      if (action == "status") {
++        report = khas_ ? khas_->Status(tab) : "Kapalı";
++      } else if (auto mode = khas::ParseMode(action)) {
++        khas_.reset();
++        khas_ = khas::Start(tab, *mode);
++        report = khas_ ? khas_->Status(tab) : "Kapalı";
++      } else {
++        report = "Komut tanınmadı";
++      }
++    }
++  }
++#endif
++  std::move(callback).Run(report);
++}
++
+ void AIChatUIPageHandler::ShowSoftKeyboard() {
+ #if BUILDFLAG(IS_ANDROID)
+   ai_chat::HandleShowSoftKeyboard(owner_web_contents_.get());
+@@ -594,6 +623,10 @@ void AIChatUIPageHandler::ChatContextObserver::WebContentsDestroyed() {
+ }
+ 
+ void AIChatUIPageHandler::HandleWebContentsDestroyed() {
++#if BUILDFLAG(IS_WIN)
++  khas_.reset();
++#endif
++
+   active_chat_tab_helper_ = nullptr;
+   associated_content_delegate_observation_.Reset();
+   chat_context_observer_.reset();
+diff --git a/browser/ui/webui/ai_chat/ai_chat_ui_page_handler.h b/browser/ui/webui/ai_chat/ai_chat_ui_page_handler.h
+index 317ed0f90..6f8cdbc3b 100644
+--- a/browser/ui/webui/ai_chat/ai_chat_ui_page_handler.h
++++ b/browser/ui/webui/ai_chat/ai_chat_ui_page_handler.h
+@@ -45,6 +45,10 @@
+ #include "chrome/browser/ui/tabs/tab_strip_model_observer.h"
+ #endif
+ 
++#if BUILDFLAG(IS_WIN)
++namespace khas { class Presentation; }
++#endif
++
+ namespace content {
+ class WebContents;
+ }
+@@ -96,6 +100,8 @@ class AIChatUIPageHandler : public mojom::AIChatUIHandler,
+   void RefreshPremiumSession() override;
+   void ManagePremium() override;
+   void HandleVoiceRecognition(const std::string& conversation_uuid) override;
++  void KhasPlayback(const std::string& action,
++                    KhasPlaybackCallback callback) override;
+   void ShowSoftKeyboard() override;
+   void ProcessImageFile(const std::vector<uint8_t>& file_data,
+                         const std::string& filename,
+@@ -200,6 +206,9 @@ class AIChatUIPageHandler : public mojom::AIChatUIHandler,
+                                ShowWorkspaceFolderPickerCallback callback,
+                                std::optional<base::FilePath> selected);
+ 
++#if BUILDFLAG(IS_WIN)
++  std::unique_ptr<khas::Presentation> khas_;
++#endif
+   raw_ptr<AIChatTabHelper> active_chat_tab_helper_ = nullptr;
+   raw_ptr<content::WebContents> owner_web_contents_ = nullptr;
+   raw_ptr<Profile> profile_ = nullptr;
+diff --git a/browser/ui/webui/ai_chat/khas/cadence.h b/browser/ui/webui/ai_chat/khas/cadence.h
+new file mode 100644
+index 000000000..0db0f6691
+--- /dev/null
++++ b/browser/ui/webui/ai_chat/khas/cadence.h
+@@ -0,0 +1,67 @@
++#pragma once
++#include <cmath>
++#include <optional>
++#include <string_view>
++#include <vector>
++
++namespace khas {
++enum class Mode { kOff, kDouble, kAnime30, kAdaptive };
++inline std::optional<Mode> ParseMode(std::string_view command) {
++  if (command == "off")
++    return Mode::kOff;
++  if (command == "double")
++    return Mode::kDouble;
++  if (command == "adaptive")
++    return Mode::kAdaptive;
++  if (command == "anime30" || command == "Bu sekmede 30 FPS anime modunu aç")
++    return Mode::kAnime30;
++  return std::nullopt;
++}
++
++// Time is in milliseconds. Process only a completed pair, never extrapolate.
++// Output deadlines are shifted by one source period for interpolation.
++class Cadence {
++ public:
++  void Reset() {
++    next_ = -1;
++    skip_ = 0;
++  }
++  std::vector<float> Phases(Mode mode,
++                            double start,
++                            double end,
++                            double gpu_ms,
++                            double motion) {
++    const double dt = end - start;
++    if (!(start >= 0 && dt >= 2 && dt <= 250) || mode == Mode::kOff) {
++      Reset();
++      return {};
++    }
++    if (mode == Mode::kDouble)
++      return {.5f};
++    if (mode == Mode::kAdaptive) {
++      if (!(motion > 0.0001 && motion < .32))
++        return {};
++      if (gpu_ms > dt * .35 && ++skip_ < 7)
++        return {};
++      skip_ = 0;
++      return {.5f};
++    }
++    if (dt <= 1000.0 / 30.0) {
++      Reset();
++      return {};
++    }
++    constexpr double tick = 1000.0 / 30.0;
++    if (next_ < start - .001 || next_ > end + tick)
++      next_ = start;
++    std::vector<float> result;
++    for (; next_ < end - .001; next_ += tick)
++      result.push_back(static_cast<float>(
++          (next_ - start < .001) ? 0 : (next_ - start) / dt));
++    return result;
++  }
++
++ private:
++  double next_ = -1;
++  int skip_ = 0;
++};
++}  // namespace khas
+diff --git a/browser/ui/webui/ai_chat/khas/engine.cc b/browser/ui/webui/ai_chat/khas/engine.cc
+new file mode 100644
+index 000000000..9a135d81b
+--- /dev/null
++++ b/browser/ui/webui/ai_chat/khas/engine.cc
+@@ -0,0 +1,130 @@
++#include "engine.h"
++#include <windows.h>
++#include "flyhigh.h"
++#if __has_include("base/memory/raw_ptr.h")
++#include "base/memory/raw_ptr.h"
++#else
++template <typename T>
++using raw_ptr = T*;
++#endif
++
++namespace khas {
++#define KHAS_ABI(X)                                                           \
++  X(engine_create)                                                            \
++  X(engine_destroy) X(engine_info) X(model_load) X(model_destroy)             \
++      X(session_options_init) X(session_create) X(session_destroy)            \
++          X(session_add_input) X(session_add_output) X(session_write_rgba)    \
++              X(session_pair_timed) X(session_mid_timed) X(session_read_rgba) \
++                  X(session_warm_up)
++
++struct Engine::Impl {
++  HMODULE dll = nullptr;
++  raw_ptr<FhEngine> engine = nullptr;
++  raw_ptr<FhModel> model = nullptr;
++  raw_ptr<FhSession> session = nullptr;
++  int a = -1, b = -1, out = -1;
++  size_t bytes = 0;
++#define DECLARE(name) decltype(&fh_##name) name = nullptr;
++  KHAS_ABI(DECLARE)
++#undef DECLARE
++  ~Impl() {
++    if (session)
++      session_destroy(session);
++    if (model)
++      model_destroy(model);
++    if (engine)
++      engine_destroy(engine);
++    if (dll)
++      FreeLibrary(dll);
++  }
++};
++
++Engine::Engine() = default;
++Engine::~Engine() = default;
++
++bool Engine::Open(const std::wstring& dll,
++                  const std::string& models,
++                  uint32_t w,
++                  uint32_t h) {
++  impl_.reset();
++  if (w < 64 || h < 64 || w > 4096 || h > 4096)
++    return false;
++  auto p = std::make_unique<Impl>();
++  p->dll = LoadLibraryExW(
++      dll.c_str(), nullptr,
++      LOAD_LIBRARY_SEARCH_DLL_LOAD_DIR | LOAD_LIBRARY_SEARCH_SYSTEM32);
++  if (!p->dll)
++    return false;
++#define BIND(name)                               \
++  p->name = reinterpret_cast<decltype(p->name)>( \
++      GetProcAddress(p->dll, "fh_" #name));      \
++  if (!p->name)                                  \
++    return false;
++  KHAS_ABI(BIND)
++#undef BIND
++#undef KHAS_ABI
++  p->model = p->model_load(models.c_str());
++  if (!p->model)
++    return false;
++  // The Vulkan runtime may retain thread-local destructors after shutdown.
++  // Keep the validated FlyHigh module mapped until process exit.
++  HMODULE pinned = nullptr;
++  if (!GetModuleHandleExW(GET_MODULE_HANDLE_EX_FLAG_PIN, dll.c_str(),
++                          &pinned) ||
++      pinned != p->dll)
++    return false;
++  p->engine = p->engine_create(nullptr);
++  if (!p->engine)
++    return false;
++  FhSessionOptions opts{};
++  if (p->session_options_init(&opts, sizeof opts, w, h) < 0)
++    return false;
++  opts.fast_render = opts.linear_t = 0;
++  p->session = p->session_create(p->engine, p->model, &opts);
++  if (!p->session)
++    return false;
++  p->a = p->session_add_input(p->session);
++  p->b = p->session_add_input(p->session);
++  p->out = p->session_add_output(p->session);
++  if (p->a < 0 || p->b < 0 || p->out < 0 || p->session_warm_up(p->session) < 0)
++    return false;
++  p->bytes = size_t(w) * h * 4;
++  impl_ = std::move(p);
++  return true;
++}
++
++std::string Engine::Device() const {
++  char buf[2048]{};
++  if (!impl_ || impl_->engine_info(impl_->engine, buf, sizeof buf) < 0)
++    return {};
++  return buf;
++}
++
++Frame Engine::Generate(std::span<const uint8_t> a,
++                       std::span<const uint8_t> b,
++                       float phase) {
++  if (!impl_ || !(phase > 0 && phase < 1))
++    return {};
++  const auto& p = *impl_;
++  if (a.size() != p.bytes || b.size() != p.bytes)
++    return {};
++  Frame f;
++  if (p.session_write_rgba(p.session, p.a, a.data(), a.size()) < 0 ||
++      p.session_write_rgba(p.session, p.b, b.data(), b.size()) < 0)
++    return {};
++  int pair = p.session_pair_timed(p.session, p.a, p.b, &f.pair_ms);
++  if (pair < 0)
++    return {};
++  if (!pair)
++    f.pair_ms = -1;
++  int mid = p.session_mid_timed(p.session, phase, p.out, &f.mid_ms);
++  if (mid < 0)
++    return {};
++  if (!mid)
++    f.mid_ms = -1;
++  f.rgba.resize(p.bytes);
++  if (p.session_read_rgba(p.session, p.out, f.rgba.data(), p.bytes) < 0)
++    return {};
++  return f;
++}
++}  // namespace khas
+diff --git a/browser/ui/webui/ai_chat/khas/engine.h b/browser/ui/webui/ai_chat/khas/engine.h
+new file mode 100644
+index 000000000..2e9dc24c8
+--- /dev/null
++++ b/browser/ui/webui/ai_chat/khas/engine.h
+@@ -0,0 +1,36 @@
++#pragma once
++#include <cstdint>
++#include <memory>
++#include <span>
++#include <string>
++#include <vector>
++
++namespace khas {
++struct Frame {
++  std::vector<uint8_t> rgba;
++  double pair_ms = -1;
++  double mid_ms = -1;
++};
++
++// Owned and called on one sequenced worker. Empty output means present
++// original.
++class Engine {
++ public:
++  Engine();
++  ~Engine();
++  Engine(const Engine&) = delete;
++  Engine& operator=(const Engine&) = delete;
++  bool Open(const std::wstring& dll,
++            const std::string& models,
++            uint32_t width,
++            uint32_t height);
++  Frame Generate(std::span<const uint8_t> a,
++                 std::span<const uint8_t> b,
++                 float phase);
++  std::string Device() const;
++
++ private:
++  struct Impl;
++  std::unique_ptr<Impl> impl_;
++};
++}  // namespace khas
+diff --git a/browser/ui/webui/ai_chat/khas/flyhigh.h b/browser/ui/webui/ai_chat/khas/flyhigh.h
+new file mode 100644
+index 000000000..8435af2e9
+--- /dev/null
++++ b/browser/ui/webui/ai_chat/khas/flyhigh.h
+@@ -0,0 +1,381 @@
++/* FlyHigh Engine: C ABI (crates/flyhigh-capi, docs/api-c.md). Link against flyhigh (.dll / .so / .dylib / .a).
++ *
++ * The engine's layers behind opaque handles:
++ *   FhEngine     the device (fh_engine_*): one per GPU, sessions and streams share it
++ *   FhModel      weights and graph (fh_model_*): CPU data, several may live beside one engine
++ *   FhSession    the plans for one frame size (fh_session_*): two frames in, one frame at phase t out
++ *   FhStream     frames with timestamps in, intervals out (fh_stream_*): the ring, the pair classifier, cadence
++ *   FhPacer      what to present on this display tick and what to generate (fh_pacer_*): pure logic, no clock
++ *   FhGenerator  the CPU convenience (fh_generator_*): source frames in, the frames to display out, in order
++ * Frames cross this ABI as RGBA8 bytes (width * height * 4); GPU frames come in through the interop calls
++ * (fh_session_import_d3d11, fh_stream_import_d3d11; fh_vk_* from the host's own Vulkan device).
++ * Threads: an engine, the models given to it and every session, stream and generator made from them share state;
++ * use that group from one thread at a time. A pacer shares nothing.
++ * Errors: a call returns NULL or -1 and fh_last_error() holds the message.
++ * Options: start from fh_*_options_init(&o, sizeof o, ...) and change what you need. Every options struct begins with
++ * `size`, the bytes of the host's build of it: a library newer than the host keeps its defaults for the fields the
++ * host does not know.
++ * ABI: FH_ABI_MAJOR / FH_ABI_MINOR are what this header describes, fh_abi_version() what the loaded library has. A host
++ * built for (M, m) runs on any library (M, m') with m' >= m.
++ */
++#ifndef FLYHIGH_RUNTIME_H
++#define FLYHIGH_RUNTIME_H
++#include <stddef.h>
++#include <stdint.h>
++#ifdef __cplusplus
++extern "C" {
++#endif
++
++#define FH_ABI_MAJOR 1
++#define FH_ABI_MINOR 10
++void         fh_abi_version(uint32_t* major, uint32_t* minor);
++/* ABI 1.4: the GPU scheduling priority of the whole process, 0 normal, 1 realtime (ahead of a game's frames). 1 set,
++ * 0 where the platform has no such control (only Windows has), -1 error */
++int          fh_set_gpu_priority(uint32_t priority);
++
++typedef struct FhEngine FhEngine;
++typedef struct FhModel FhModel;
++typedef struct FhSession FhSession;
++typedef struct FhStream FhStream;
++typedef struct FhPacer FhPacer;
++typedef struct FhGenerator FhGenerator;
++
++/* message of the last failed call on this thread (empty string if none) */
++const char*  fh_last_error(void);
++
++typedef struct FhEngineOptions {
++    uint32_t size;              /* sizeof the struct as the host built it: fh_engine_options_init sets it */
++    uint32_t backend;           /* 0 automatic (default), 1 Vulkan, 2 DX12, 3 Metal, 4 OpenGL */
++    uint32_t tensor_cores;      /* 1 = cooperative-matrix kernels on NVIDIA over Vulkan (default), 0 = portable only */
++    uint32_t autotune;          /* 1 = time conv kernels per shape when a session is built (default), 0 = fixed */
++    const char* adapter;        /* NULL = the high-performance GPU (default); "#1", "10de:2803", "4060", "low-power" */
++    uint32_t precision;         /* 0 automatic (default: f16 where the GPU has shader-f16, else f32), 1 f16, 2 f32 */
++    const char* tune_cache;     /* NULL (default) or a directory: autotune results persist there, timed once per GPU / driver */
++    uint32_t compact_memory;    /* 1 = small allocator blocks (default) */
++    const char* dxc_path;       /* Windows DX12: directory or path of dxcompiler.dll (dxil.dll beside it). NULL (default) =
++                                   beside this library, then the DLL search path; without it FXC: slow compiles, no f16 */
++} FhEngineOptions;
++
++int          fh_engine_options_init(FhEngineOptions* out, size_t size);      /* 0, or -1 for a size it does not know */
++FhEngineOptions fh_engine_options_default(void);                              /* deprecated: fh_engine_options_init */
++FhEngine*    fh_engine_create(const FhEngineOptions* options);               /* NULL options = the defaults */
++void         fh_engine_destroy(FhEngine* engine);                             /* after its sessions and streams */
++/* JSON {"name","class":"tc-f16"|"portable-f16"|"portable-f32","tensor_cores","timestamps","bgra_storage",
++ *       "shader_compiler":"dxc"|"fxc"|null (DX12 only)}; bytes or -1 */
++int          fh_engine_info(const FhEngine* engine, char* buf, size_t cap);
++/* JSON: the device, kernels compiled so far, autotune entries, tensor bytes; bytes written or -1 */
++int          fh_engine_report_json(const FhEngine* engine, char* buf, size_t cap);
++
++FhModel*     fh_model_load(const char* dir);                /* graph.json, flyhighfg.json, flyhighfg.bin in dir */
++FhModel*     fh_model_from_bytes(const uint8_t* graph_json, size_t graph_len, const uint8_t* manifest_json, size_t manifest_len,
++                                 const uint8_t* weights, size_t weights_len);
++void         fh_model_destroy(FhModel* model);
++/* JSON {"name","train_step","graph_ops","tensors","render_sampling","format_version"}; bytes written or -1 */
++int          fh_model_info(const FhModel* model, char* buf, size_t cap);
++
++typedef struct FhSessionOptions {
++    uint32_t size;              /* sizeof the struct as the host built it: fh_session_options_init sets it */
++    uint32_t width, height;     /* frame size (>= 64 x 64) */
++    uint32_t internal_w, internal_h;   /* network resolution; 0,0 = automatic (480-line rung above 960 px, else the frame) */
++    uint32_t k;                 /* fine-flow iterations 1..3; 0 = auto (default, ABI 1.7): a stream times 2 and keeps them
++                                   within precise_budget_ms, else 1 */
++    uint32_t repair;            /* periodic-structure repair: 0 off (default from ABI 1.7), 1 safe, 2 aggressive (drawn content) */
++    uint32_t render;            /* 0 = the model's sampler (default), 1 = bilinear, 2 = bicubic */
++    uint32_t keep_static;       /* 1 = static protection: pixels unchanged for static_frames frames (HUD, logos) are kept */
++    uint32_t static_frames;     /* unchanged source frames before a pixel is protected (default 8) */
++    uint32_t static_tolerance;  /* largest change, 0..255 levels, still counted as unchanged (default 4) */
++    uint32_t fast_render;       /* 1 = render from the source textures (same quality, cheaper per generated frame) */
++    uint32_t linear_t;          /* 1 = with fast_render: the t-dependent network once per pair, phases scaled linearly */
++    uint32_t keep_maps;         /* 1 = keep the repair maps after the pair (the Stream's cadence; raises repair to 1) */
++    uint32_t protection_mask;   /* 1 = the host paints pixels never interpolated (fh_session_write_mask), with or without keep_static */
++    const char* tune;           /* NULL or the autotune table text for this device and size */
++    uint32_t nearest_source;    /* 1 = where the two warps disagree over a region, the nearer source frame alone (exact render only) */
++    uint32_t precise_motion;    /* 1 = above 1280 px, motion on 400 lines refined on 800 (more GPU time per pair); 2 = auto
++                                   (ABI 1.6): a stream keeps it when its pair fits precise_budget_ms, measured at fh_stream_warm_up (refined twice
++                                   instead of three times when only that fits) */
++    double   precise_budget_ms; /* precise_motion 2 or k 0: the most GPU ms a source frame may cost at x2, pair stage,
++                                   t-dependent network and one frame (0 = the default, 6; ABI 1.6) */
++    uint32_t precise_iterations; /* refinements of precise motion 1..3, 0 = three; precise_motion 2 starts there and steps
++                                    down (ABI 1.8): a host that remembers the stage a device kept skips timing the ones above */
++    uint32_t skip_refine;       /* 1 = leave the residual head of the t-dependent network out: cheaper on slow GPUs, a
++                                   little softer on drawn content (ABI 1.9; 0 runs it, the default) */
++    uint32_t static_cell;       /* 2 = static protection tests and keeps cells of 2 x 2 pixels: a quarter of its GPU time,
++                                   fast_render only, no protection_mask (ABI 1.10; 0 or 1 = each pixel, the default) */
++    uint32_t reserved;          /* 0 */
++} FhSessionOptions;
++
++int          fh_session_options_init(FhSessionOptions* out, size_t size, uint32_t width, uint32_t height);
++FhSessionOptions fh_session_options_default(uint32_t width, uint32_t height);   /* deprecated: fh_session_options_init */
++FhSession*   fh_session_create(const FhEngine* engine, const FhModel* model, const FhSessionOptions* options);
++void         fh_session_destroy(FhSession* session);                          /* as fh_stream_destroy */
++int          fh_session_add_input(FhSession* session);                        /* the new slot's index, or -1 */
++int          fh_session_add_output(FhSession* session);
++int          fh_session_write_rgba(const FhSession* session, uint32_t slot, const uint8_t* rgba, size_t len);
++int          fh_session_write_mask(const FhSession* session, const uint8_t* mask, size_t len);   /* width * height bytes, 0 interpolates; from the next pair */
++/* waits for the GPU; bytes written (width * height * 4) or -1 */
++int          fh_session_read_rgba(const FhSession* session, uint32_t slot, uint8_t* buf, size_t cap);
++int          fh_session_pair(const FhSession* session, uint32_t a, uint32_t b);    /* the motion of the interval (a, b) */
++int          fh_session_mid(const FhSession* session, float t, uint32_t out);      /* phase t of the last pair into out */
++int          fh_session_generate(const FhSession* session, uint32_t a, uint32_t b, float t, uint32_t out);
++/* GPU time in ms: 1 = measured (ms filled), 0 = no timestamp queries on this device, -1 = error */
++int          fh_session_pair_timed(const FhSession* session, uint32_t a, uint32_t b, double* ms);
++int          fh_session_mid_timed(const FhSession* session, float t, uint32_t out, double* ms);
++int          fh_session_warm_up(FhSession* session);                          /* compile every kernel before the first frame */
++/* Windows: a D3D11 texture shared through an NT handle (D3D11_RESOURCE_MISC_SHARED_NTHANDLE) becomes an input slot of the
++ * session without a copy (DX12 engine from ABI 1.5, or Vulkan with VK_KHR_external_memory_win32); the slot, or -1
++ * (elsewhere always -1).
++ * Import before the first D3D11 write and before fh_*_warm_up: NVIDIA's driver counts a texture written before the
++ * import twice in the process's video memory, and the warm-up then runs on the imported slots instead of its own. */
++int          fh_session_import_d3d11(FhSession* session, const FhEngine* engine, intptr_t handle, uint32_t width, uint32_t height);
++/* ABI 1.3, Windows: a shared D3D11 texture as an output slot; fh_session_mid writes into it, no copy. rgba8unorm,
++ * created with D3D11_BIND_UNORDERED_ACCESS | D3D11_BIND_SHADER_RESOURCE; the slot, or -1. D3D11 reads it after the
++ * engine wrote it: fh_vk_signal on a fence from fh_d3d11_fence_import, then ID3D11DeviceContext4::Wait. */
++int          fh_session_import_output_d3d11(FhSession* session, const FhEngine* engine, intptr_t handle, uint32_t width, uint32_t height);
++int          fh_session_report_json(const FhSession* session, char* buf, size_t cap);
++
++typedef struct FhStreamOptions {
++    uint32_t size;              /* sizeof the struct as the host built it: fh_stream_options_init sets it */
++    uint32_t mode;              /* 0 realtime (default), 1 video (one frame of lookahead) */
++    uint32_t cadence;           /* video: 1 = re-time elements animated on 2s (anime) */
++    double   scene_cut;         /* mean-difference threshold (0..1) above which a pair is tested for a cut; 0 = never (default 0.06) */
++    uint32_t held_frames;       /* 1 = detect repeated frames (default 0) */
++    double   held_mean, held_max;   /* their thresholds; 0 = the defaults 0.0033 / 0.06 */
++    uint32_t inputs, outputs;   /* slots created up front (default 4 / 4; 8 MB each at 1080p): a host that imports
++                                   its own textures sets 0 and adds what it needs */
++} FhStreamOptions;
++
++typedef struct FhClassification {
++    uint32_t kind;              /* 0 motion, 1 scene cut, 2 held frame */
++    float    mean, max;         /* mean and largest per-cell difference, 0..1 */
++    uint32_t black;             /* 1 = the frames are identical */
++    double   motion;            /* the Pacer's motion units (0..765) */
++} FhClassification;
++
++typedef struct FhPush {
++    uint32_t ready;             /* 1 = an interval can be generated now */
++    int32_t  base_slot;         /* the real frame that starts it (present it unless fh_stream_real_replaced) */
++    uint32_t stats_pending;     /* 1 = fh_stream_resolve_stats before generating (video + cadence) */
++    double   start_pts, end_pts;
++} FhPush;
++
++int          fh_stream_options_init(FhStreamOptions* out, size_t size);
++FhStreamOptions fh_stream_options_default(void);                              /* deprecated: fh_stream_options_init */
++FhStream*    fh_stream_create(const FhEngine* engine, const FhModel* model, const FhSessionOptions* session, const FhStreamOptions* options);
++void         fh_stream_destroy(FhStream* stream);                             /* waits for the GPU's work so far: its memory is free on return */
++int          fh_stream_add_input(FhStream* stream, const FhEngine* engine);
++int          fh_stream_add_output(FhStream* stream, const FhEngine* engine);
++/* the slot to write the next frame into: never one the stream still reads nor one of the n slots in in_use; -1 = add inputs */
++int          fh_stream_next_input(FhStream* stream, const uint32_t* in_use, size_t n);
++int          fh_stream_write_rgba(const FhStream* stream, const FhEngine* engine, uint32_t slot, const uint8_t* rgba, size_t len);
++int          fh_stream_write_mask(const FhStream* stream, const FhEngine* engine, const uint8_t* mask, size_t len);
++/* the pair (previous, slot) before pushing it, waiting for the GPU: 1 = out filled, 0 = take it as motion, -1 = error */
++int          fh_stream_classify(FhStream* stream, const FhEngine* engine, uint32_t previous, uint32_t slot, FhClassification* out);
++/* the newest frame is in slot with timestamp pts (the host's units, usually media ms): runs its pair; 0 / -1 */
++int          fh_stream_push(FhStream* stream, const FhEngine* engine, uint32_t slot, double pts, FhPush* out);
++/* fh_stream_push for a frame nothing will be generated before (fh_pacer_wants_pair returned 0): the pair stage is left
++ * out, out->ready is 0 and fh_stream_generate writes nothing until the next push; in video mode this is fh_stream_push */
++int          fh_stream_push_idle(FhStream* stream, const FhEngine* engine, uint32_t slot, double pts, FhPush* out);
++int          fh_stream_resolve_stats(FhStream* stream, const FhEngine* engine);
++int          fh_stream_real_replaced(const FhStream* stream);
++/* phase t of the current interval into out: 1 = written, 0 = the source frame is enough, -1 = error */
++int          fh_stream_generate(FhStream* stream, const FhEngine* engine, float t, uint32_t out);
++int          fh_stream_read_rgba(const FhStream* stream, const FhEngine* engine, uint32_t out, uint8_t* buf, size_t cap);
++int          fh_stream_warm_up(FhStream* stream, const FhEngine* engine);
++int          fh_stream_import_d3d11(FhStream* stream, const FhEngine* engine, intptr_t handle, uint32_t width, uint32_t height);   /* as fh_session_import_d3d11 */
++int          fh_stream_import_output_d3d11(FhStream* stream, const FhEngine* engine, intptr_t handle, uint32_t width, uint32_t height);   /* ABI 1.3, as fh_session_import_output_d3d11 */
++/* ABI 1.3: release a slot (the engine's texture, or its hold on an imported one: an import keeps the memory counted
++ * in the process until then); the next slot added takes its index, fh_stream_next_input skips it meanwhile.
++ * -1 for an input the stream still reads (one of the last frames pushed); the host keeps the slots it presents. */
++int          fh_stream_remove_input(FhStream* stream, const FhEngine* engine, uint32_t slot);
++int          fh_stream_remove_output(FhStream* stream, const FhEngine* engine, uint32_t out);
++int          fh_stream_reset(FhStream* stream);                               /* seek, decoder gap */
++/* camera warp (ARCHITECTURE.md): mouse counts at t, on the clock of push's pts (then arrival times in host ms); the
++ * first call starts it. warp: the frame about to be presented at now (input slot, or output slot when output is 1)
++ * turned by the mouse motion since, into output slot out: 1 = present out, 0 = off, present the frame as it is */
++int          fh_stream_mouse(FhStream* stream, const FhEngine* engine, double t, double dx, double dy);
++int          fh_stream_set_mouse_captured(FhStream* stream, uint32_t captured);
++int          fh_stream_warp(FhStream* stream, const FhEngine* engine, uint32_t output, uint32_t slot, uint32_t out, double now);
++
++/* the camera warp's options (docs/options.md), set at any time; before the first mouse input they wait for it */
++typedef struct FhWarpOptions {
++    uint32_t size;              /* sizeof the struct as the host built it: fh_warp_options_init sets it */
++    uint32_t lock_confirm;      /* moving pairs in a row that lock a block before the render keeps it (1..255, default 2) */
++    double hfov_deg;            /* the game's horizontal field of view, 10..170 (default 106); the zoomed one while a scope is up */
++    float lock_margin;          /* a block is locked when standing still explains it better than the turn by this (default 6/255) */
++    float lock_rel;             /* and by this share of the turned difference (default 0.3); higher locks fewer blocks */
++    float lock_still;           /* and its difference in place stays under this (default 4/255) */
++    float lock_still_rel;       /* and under this share of the turned difference (default 0.25) */
++} FhWarpOptions;
++
++int          fh_warp_options_init(FhWarpOptions* out, size_t size);
++int          fh_stream_set_warp_options(FhStream* stream, const FhEngine* engine, const FhWarpOptions* options);
++int          fh_stream_report_json(const FhStream* stream, char* buf, size_t cap);
++
++/* Pacer: the engine's scheduler for a host with its own display loop (ARCHITECTURE.md).
++ * Pure logic, no clock: every call takes `now`, the host's monotonic milliseconds. Per display tick call
++ * fh_pacer_tick, present what it says, generate the requests (fh_pacer_requests) through the stream and report
++ * each with fh_pacer_generated. Per source frame, once its kind is known, call fh_pacer_source_frame, generate the
++ * requests it returns, then push the frame: with fh_stream_push when fh_pacer_wants_pair says the new pair will be
++ * generated from, with fh_stream_push_idle when not. Frames are the host's own ids (slot indices). A host that ticks
++ * on another thread may get a request for the new pair between fh_pacer_source_frame and that push: hold it until
++ * the push, do not drop it. After the push, fh_pacer_pair_ready (ABI 1.2) gives the requests from the new pair that
++ * are due soon at once instead of with the next tick: generate them like a tick's. */
++typedef struct FhPacerOptions {
++    uint32_t size;              /* sizeof the struct as the host built it: fh_pacer_options_init sets it */
++    uint32_t mode;              /* 0 auto (default), 1 a fixed factor, 2 the display's rate, 3 target_fps */
++    uint32_t factor;            /* mode 1: presentations per source frame, 1..32 */
++    double   target_fps;        /* mode 3 */
++    uint32_t max_factor;        /* ceiling of auto, 1..32 (default 8; past 8 raise queue_capacity too) */
++    double   fps_limit;         /* auto capped at this rate, 0 = none */
++    uint32_t lookahead;         /* 1 = the generated interval is one frame back (video mode of the stream) */
++    uint32_t limit_to_display;  /* 1 (default) = the refresh rate is a ceiling; 0 = generate above it */
++    uint32_t fill_display;      /* mode 2: 1 = fill the whole panel rate instead of leaving the headroom */
++    double   display_headroom;  /* share of the refresh rate the planner may use (0.97) */
++    double   compute_budget;    /* share of the source interval the GPU may spend per interval (0.9) */
++    double   delay_floor_ms, delay_max_ms;        /* presentation delay window (60, 180) */
++    double   lateness_intervals;                  /* how late a frame may still be shown, in output intervals (3) */
++    uint32_t queue_capacity;                      /* pending presentations (24) */
++    double   pressure_tau_ms;                     /* drop pressure memory (300) */
++    double   penalty_up, penalty_burst, penalty_min_gap_ms;   /* AIMD thresholds (1.2, 3, 500) */
++    uint32_t penalty_max;                         /* steps auto may lose (3) */
++    double   recovery_after_ms;                   /* clean time before auto recovers a step (6000) */
++    double   stall_window_ms, stall_rate_limit;   /* drops within the window after a host stall are exempt (20, 4 per 2 s) */
++    double   settle_ms;                           /* drops exempt after fh_pacer_mode_change (1200) */
++    uint32_t motion_adaptive;                     /* 1 (default) = fewer mids on fast scenes */
++    double   min_present_interval_ms;             /* the host's present spacing limit (0; Firefox 7) */
++    double   playback_rate;                       /* media seconds per wall second (1) */
++    double   mid_cost_seed_ms, pair_cost_seed_ms; /* assumed GPU costs until measured (10, 4) */
++    uint32_t gpu_timestamps;                      /* 1 (default) = the host measures GPU time, probes make sense */
++    uint32_t low_latency;                         /* 1 = games: the least presentation delay that still fits the work */
++    double   spread;                              /* ABI 1.4, low_latency: share of an interval the in-betweens take (1) */
++} FhPacerOptions;
++
++typedef struct FhSourceFrame {
++    uint32_t id;                /* the host's id of the frame (a slot index) */
++    double   pts_ms;            /* media or capture time */
++    uint32_t kind;              /* 0 motion, 1 scene cut, 2 held frame */
++    uint32_t has_motion;        /* 1 = `motion` is set (the pair's mean difference in 0..765 units) */
++    double   motion;
++    uint32_t skipped;           /* frames the host knows it missed before this one */
++} FhSourceFrame;
++
++typedef struct FhRequest {
++    uint64_t id;
++    uint32_t previous, current; /* the pair: phase t of (previous, current) */
++    float    t;
++    double   due_ms;            /* wanted on screen at */
++    uint32_t retime;            /* 1 = the interval's real slot re-timed (t 0); the stream may say the source is enough: fh_pacer_skipped */
++    uint32_t probe;             /* 1 = run whatever the budget says, so the cost sample teaches the controller */
++} FhRequest;
++
++typedef struct FhTick {
++    uint32_t has_present;       /* 1 = show frame_kind / frame_id now */
++    uint32_t frame_kind;        /* 0 = one of the host's source frames, 1 = an output slot */
++    uint32_t frame_id;
++    double   due_ms, late_ms;
++    uint32_t mid;               /* 1 = a generated frame */
++    uint32_t fallback;          /* 1 = the generated frame was not there in time; this is its anchor */
++    uint32_t factor;            /* the factor in force */
++    uint32_t dropped;           /* frames skipped on this tick */
++    uint32_t requests;          /* frames to generate now: fh_pacer_requests */
++} FhTick;
++
++int          fh_pacer_options_init(FhPacerOptions* out, size_t size);
++FhPacerOptions fh_pacer_options_default(void);                                /* deprecated: fh_pacer_options_init */
++FhPacer*     fh_pacer_create(const FhPacerOptions* options);                 /* NULL options = the defaults */
++void         fh_pacer_destroy(FhPacer* pacer);
++int          fh_pacer_set_options(FhPacer* pacer, double now, const FhPacerOptions* options);   /* live; 0 / -1 */
++int          fh_pacer_tick(FhPacer* pacer, double now, FhTick* out);          /* 0 / -1 */
++/* ABI 1.4, for a host that presents at any moment (tearing, variable refresh): between ticks, what is due now, like
++ * fh_pacer_tick. Poll after fh_pacer_generated and at fh_pacer_next_due, and keep calling fh_pacer_tick every tick */
++int          fh_pacer_poll(FhPacer* pacer, double now, FhTick* out);          /* 0 / -1 */
++/* ABI 1.4: when to poll next unless a frame is generated before (may be past); INFINITY with nothing queued, NaN on error */
++double       fh_pacer_next_due(const FhPacer* pacer);
++/* returns how many requests must be generated before the pair changes (fh_pacer_requests), or -1 */
++int          fh_pacer_source_frame(FhPacer* pacer, double now, const FhSourceFrame* frame);
++/* copies the requests of the last tick / source_frame into buf (at most cap); returns how many there are in all */
++int          fh_pacer_requests(const FhPacer* pacer, FhRequest* buf, size_t cap);
++int          fh_pacer_generated(FhPacer* pacer, double now, uint64_t request, uint32_t output);   /* generated into output slot */
++int          fh_pacer_skipped(FhPacer* pacer, uint64_t request);             /* the source frame is enough */
++/* until when generating a request is still worth it (host ms, ABI 1.1); -1 once the pacer no longer waits for it.
++ * An in-between reported generated by then is shown, until the entry after it is due, so later than its due_ms;
++ * a re-time (retime 1, video) only until the source frame it replaces is shown, which can be before its due_ms. A
++ * host that saves GPU time drops a request past this, not past due_ms */
++double       fh_pacer_request_deadline(const FhPacer* pacer, uint64_t request);
++/* after fh_pacer_source_frame and the push of that frame: requests from the new pair due soon (fh_pacer_requests), -1 */
++int          fh_pacer_pair_ready(FhPacer* pacer, double now);
++/* after fh_pacer_source_frame: 1 = the pair that frame closed will be generated from, 0 = not (a cut, a held frame,
++ * a factor of 1: fh_stream_push_idle), -1 = error */
++int          fh_pacer_wants_pair(const FhPacer* pacer);
++/* stage 0 pair, 1 mid, 2 present; 1 = taken, 0 = ignored inside the settle window (measure again), -1 = error */
++int          fh_pacer_cost_sample(FhPacer* pacer, double now, uint32_t stage, double ms);
++int          fh_pacer_host_stall(FhPacer* pacer, double now, double ms);
++int          fh_pacer_mode_change(FhPacer* pacer, double now);               /* fullscreen, resize: a settle window */
++int          fh_pacer_reset(FhPacer* pacer, double now);                     /* seek, new source */
++int          fh_pacer_report_json(const FhPacer* pacer, char* buf, size_t cap);   /* bytes written or -1 */
++int          fh_pacer_record(FhPacer* pacer, const char* host);                /* record the calls from now on as trace v1 */
++int          fh_pacer_trace_json(const FhPacer* pacer, char* buf, size_t cap);    /* the recording; bytes written or -1 */
++
++typedef struct FhOptions {
++    uint32_t size;              /* sizeof the struct as the host built it: fh_options_init sets it */
++    uint32_t width, height;     /* frame size (>= 64 x 64) */
++    uint32_t k;                 /* fine-flow iterations 1..3; 0 = auto (default): 2, or 1 on the coarse level of precise motion (ABI 1.7) */
++    uint32_t internal_w, internal_h;   /* network resolution; 0,0 = automatic (480-line rung above 960 px, else the frame) */
++    uint32_t mode;              /* 0 realtime (default), 1 video (one frame of lookahead) */
++    uint32_t repair;            /* periodic-structure repair: 0 off (default from ABI 1.7), 1 safe, 2 aggressive (drawn content) */
++    uint32_t cadence;           /* video mode only: 1 = re-time elements animated on 2s (default 0) */
++    uint32_t render_sampling;   /* 0 = the model's (default), 1 = bilinear, 2 = bicubic */
++    uint32_t keep_static;       /* 1 = static protection: pixels unchanged for static_frames frames (HUD, logos) are kept */
++    uint32_t static_frames;     /* unchanged source frames before a pixel is protected (default 8; 0 = default) */
++    uint32_t static_tolerance;  /* largest change, 0..255 levels, still counted as unchanged (default 4) */
++    uint32_t fast_render;       /* 1 = render from the source textures (same quality, cheaper per generated frame) */
++    uint32_t linear_t;          /* 1 = with fast_render: the t-dependent network once per pair, phases scaled linearly */
++} FhOptions;
++
++int          fh_options_init(FhOptions* out, size_t size, uint32_t width, uint32_t height);
++FhOptions    fh_options_default(uint32_t width, uint32_t height);            /* deprecated: fh_options_init */
++FhGenerator* fh_generator_create(const FhEngine* engine, const FhModel* model, const FhOptions* options);
++void         fh_generator_destroy(FhGenerator* generator);                    /* as fh_stream_destroy */
++/* pushes until the first push that queues frames: 1 (realtime: the source frame itself) or 3 (video: lookahead) */
++int          fh_generator_warmup(const FhGenerator* generator);
++/* push one source frame; returns the number of output frames now queued (pop them before the next push), or -1 */
++int          fh_generator_push(FhGenerator* generator, const uint8_t* rgba, size_t len, uint32_t factor);
++/* pop the next output frame into rgba (cap >= width*height*4); 1 = frame written (phase / real filled, either may be
++ * NULL), 0 = queue empty, -1 = error */
++int          fh_generator_pop(FhGenerator* generator, uint8_t* rgba, size_t cap, float* phase, int* real);
++
++/* Vulkan interop: frames from the host's own Vulkan device (Windows, Linux).
++ * The host exports memory and semaphores on the same GPU (compare its deviceUUID with fh_engine_vulkan_interop's):
++ * NT handles on Windows (OPAQUE_WIN32), file descriptors on Linux (OPAQUE_FD; owned by the engine once imported).
++ * Frames cross as RGBA8 rows of fh_vk_row_pitch(width) bytes in buffers: a dedicated allocation for a buffer with
++ * TRANSFER_SRC | TRANSFER_DST usage, imported with the exporter's allocation size and memory type index.
++ * copy_in waits on a semaphore before the engine reads the frame, copy_out signals one after the engine wrote it.
++ * Values: a timeline semaphore takes the value to wait for / signal (above 0); a binary one takes 0 and needs its
++ * signal submitted before the wait. */
++typedef struct FhVkBuffer FhVkBuffer;
++typedef struct FhVkSemaphore FhVkSemaphore;
++typedef struct FhVkMemory {
++    intptr_t handle;
++    uint64_t allocation_size;
++    uint32_t memory_type_index;
++} FhVkMemory;
++
++int            fh_engine_vulkan_interop(const FhEngine* engine, uint8_t* uuid);   /* 1 supported (uuid: 16 bytes or NULL), 0 not, -1 */
++uint32_t       fh_vk_row_pitch(uint32_t width);
++FhVkBuffer*    fh_vk_buffer_import(const FhEngine* engine, const FhVkMemory* memory, uint64_t size);
++void           fh_vk_buffer_destroy(FhVkBuffer* buffer);
++FhVkSemaphore* fh_vk_semaphore_import(const FhEngine* engine, intptr_t handle, uint32_t timeline);
++/* ABI 1.3, Windows: a shared ID3D11Fence (D3D11_FENCE_FLAG_SHARED, its NT handle) as a timeline semaphore, or on the
++ * DX12 engine (ABI 1.5) as a D3D12 fence, for fh_vk_signal: no Vulkan device on the host's side. */
++FhVkSemaphore* fh_d3d11_fence_import(const FhEngine* engine, intptr_t handle);
++void           fh_vk_semaphore_destroy(FhVkSemaphore* semaphore);                  /* waits for the engine's queue */
++int            fh_vk_signal(const FhEngine* engine, const FhVkSemaphore* semaphore, uint64_t value);   /* nothing copied */
++int            fh_stream_copy_in(FhStream* stream, const FhEngine* engine, uint32_t slot, const FhVkBuffer* buffer, uint32_t bytes_per_row, const FhVkSemaphore* wait, uint64_t value);
++int            fh_stream_copy_out(const FhStream* stream, const FhEngine* engine, uint32_t out, const FhVkBuffer* buffer, uint32_t bytes_per_row, const FhVkSemaphore* signal, uint64_t value);
++int            fh_session_copy_in(FhSession* session, const FhEngine* engine, uint32_t slot, const FhVkBuffer* buffer, uint32_t bytes_per_row, const FhVkSemaphore* wait, uint64_t value);
++int            fh_session_copy_out(const FhSession* session, const FhEngine* engine, uint32_t out, const FhVkBuffer* buffer, uint32_t bytes_per_row, const FhVkSemaphore* signal, uint64_t value);
++
++#ifdef __cplusplus
++}
++#endif
++#endif
+diff --git a/browser/ui/webui/ai_chat/khas/presentation.cc b/browser/ui/webui/ai_chat/khas/presentation.cc
+new file mode 100644
+index 000000000..d1b10449d
+--- /dev/null
++++ b/browser/ui/webui/ai_chat/khas/presentation.cc
+@@ -0,0 +1,355 @@
++#include "presentation.h"
++
++#include <algorithm>
++#include <cmath>
++#include <utility>
++#include <vector>
++
++#include "base/files/file_path.h"
++#include "base/functional/bind.h"
++#include "base/memory/weak_ptr.h"
++#include "base/path_service.h"
++#include "base/strings/stringprintf.h"
++#include "base/task/bind_post_task.h"
++#include "base/task/sequenced_task_runner.h"
++#include "base/task/thread_pool.h"
++#include "base/threading/sequence_bound.h"
++#include "base/timer/timer.h"
++#include "components/tabs/public/tab_interface.h"
++#include "components/viz/common/frame_timing_details.h"
++#include "ui/compositor/compositor.h"
++#include "components/viz/common/frame_sinks/copy_output_result.h"
++#include "content/public/browser/render_widget_host_view.h"
++#include "content/public/browser/web_contents.h"
++#include "content/public/browser/web_contents_observer.h"
++#include "engine.h"
++#include "third_party/skia/include/core/SkBitmap.h"
++#include "third_party/skia/include/core/SkPixmap.h"
++#include "ui/aura/window.h"
++#include "ui/compositor/layer_delegate.h"
++#include "ui/compositor/layer_textured.h"
++#include "ui/compositor/paint_recorder.h"
++#include "ui/gfx/canvas.h"
++#include "ui/gfx/image/image_skia.h"
++
++namespace khas {
++bool Eligible(content::WebContents* tab) {
++  if (!tab || tab->GetVisibility() != content::Visibility::VISIBLE ||
++      !tab->GetRenderWidgetHostView())
++    return false;
++  auto* entry = tabs::TabInterface::MaybeGetFromContents(tab);
++  if (!entry || !entry->IsActivated())
++    return false;
++  const auto& url = tab->GetLastCommittedURL();
++  return (url.SchemeIs("https") && url.host() == "www.youtube.com") ||
++         (url.SchemeIs("http") && url.host() == "127.0.0.1" &&
++          url.port() == "8765");
++}
++
++namespace {
++using Clock = base::TimeTicks;
++using Bytes = std::vector<uint8_t>;
++struct Output {
++  SkBitmap image;
++  double phase;
++  double gpu_ms;
++};
++struct Batch {
++  std::vector<Output> frames;
++  bool failed = false;
++  bool changed = false;
++  double dt = 0;
++};
++class Worker {
++ public:
++  explicit Worker(Mode mode) : mode_(mode) {}
++  Batch Push(SkBitmap bitmap, Clock now) {
++    Batch batch;
++    const int w = bitmap.width(), h = bitmap.height();
++    if (w < 64 || h < 64 || w > 4096 || h > 4096)
++      return Failure();
++    Bytes pixels(size_t(w) * h * 4);
++    auto info =
++        SkImageInfo::Make(w, h, kRGBA_8888_SkColorType, kOpaque_SkAlphaType);
++    if (!bitmap.readPixels(info, pixels.data(), w * 4, 0, 0))
++      return Failure();
++    if (size_ != gfx::Size(w, h)) {
++      base::FilePath path;
++      if (!base::PathService::Get(base::DIR_EXE, &path))
++        return Failure();
++      path = path.AppendASCII("khas");
++      if (!engine_.Open(path.AppendASCII("flyhigh.dll").value(),
++                        path.AppendASCII("models").AsUTF8Unsafe(), w, h))
++        return Failure();
++      size_ = gfx::Size(w, h);
++      last_.clear();
++    }
++    if (last_ == pixels)
++      return batch;
++    batch.changed = true;
++    if (zero_.is_null())
++      zero_ = now;
++    const double t = (now - zero_).InMillisecondsF();
++    const double dt = t - last_time_;
++    if (!last_.empty() && dt >= 2 && dt <= 200) {
++      batch.dt = dt;
++      double diff = 0;
++      for (size_t i = 0; i < pixels.size(); i += 32)
++        diff += std::abs(int(pixels[i]) - int(last_[i]));
++      const double motion = diff * 32 / (255 * pixels.size());
++      if (mode_ != Mode::kAnime30)
++        batch.frames.push_back({last_bitmap_, 0, -1});
++      auto phases = cadence_.Phases(mode_, last_time_, t, gpu_ms_, motion);
++      for (float phase : phases) {
++        if (phase == 0) {
++          batch.frames.push_back({last_bitmap_, 0, -1});
++          continue;
++        }
++        auto result = engine_.Generate(last_, pixels, phase);
++        if (result.rgba.empty())
++          return Failure();
++        SkBitmap mid;
++        if (!mid.tryAllocN32Pixels(w, h, true) ||
++            !mid.writePixels(SkPixmap(info, result.rgba.data(), w * 4)))
++          return Failure();
++        mid.setImmutable();
++        if (result.pair_ms >= 0 && result.mid_ms >= 0)
++          gpu_ms_ = result.pair_ms + result.mid_ms;
++        batch.frames.push_back({mid, phase, gpu_ms_});
++      }
++    } else {
++      cadence_.Reset();
++    }
++    last_time_ = t;
++    last_bitmap_ = bitmap;
++    last_ = std::move(pixels);
++    return batch;
++  }
++
++ private:
++  Batch Failure() {
++    Batch batch;
++    batch.failed = true;
++    return batch;
++  }
++  Mode mode_;
++  Engine engine_;
++  Cadence cadence_;
++  gfx::Size size_;
++  Clock zero_;
++  double last_time_ = 0, gpu_ms_ = -1;
++  Bytes last_;
++  SkBitmap last_bitmap_;
++};
++
++class Overlay final : public Presentation,
++                      public content::WebContentsObserver,
++                      public ui::LayerDelegate {
++ public:
++  Overlay(content::WebContents* tab, Mode mode)
++      : WebContentsObserver(tab),
++        worker_(base::ThreadPool::CreateSequencedTaskRunner(
++                    {base::MayBlock(), base::TaskPriority::USER_VISIBLE}),
++                mode) {
++    capture_.Start(FROM_HERE, base::Milliseconds(8), this, &Overlay::Capture);
++  }
++  ~Overlay() override { Stop(); }
++  std::string Status(content::WebContents* tab) const override {
++    if (web_contents() != tab || !capture_.IsRunning())
++      return "Kapalı";
++    if (started_.is_null())
++      return "Kaynak kare bekleniyor";
++    double seconds = (Clock::Now() - started_).InSecondsF();
++    if (seconds < 1 || !sources_)
++      return "Ölçüm başlıyor";
++    auto report = base::StringPrintf(
++        "Kaynak %.1f FPS, üretim %.1f FPS, ara kare %.1f FPS, çizim isteği %.1f FPS, sunum %.1f FPS. ",
++        sources_ / seconds, generated_ / seconds, mids_ / seconds, draws_ / seconds,
++        shown_ / seconds);
++    if (!intervals_.empty()) {
++      report += base::StringPrintf(
++          "Aralık p50/p95 %.1f/%.1f ms, kare yaşı %.1f/%.1f ms. ",
++          Percentile(intervals_, .5), Percentile(intervals_, .95),
++          Percentile(ages_, .5), Percentile(ages_, .95));
++    }
++    if (gpu_samples_)
++      report += base::StringPrintf("GPU ortalaması %.2f ms. ",
++                                   gpu_sum_ / gpu_samples_);
++    if (!layer_)
++      return report + "Orijinal görüntü gösteriliyor.";
++    return report + (mids_ ? "Ara kareler hareketi yumuşatırken bir kaynak "
++                             "kare kadar gecikme ekleyebilir."
++                           : "Henüz ara kare sunulmadı.");
++  }
++
++ private:
++  static double Percentile(std::vector<double> values, double p) {
++    std::sort(values.begin(), values.end());
++    return values[static_cast<size_t>(std::ceil(p * values.size())) - 1];
++  }
++  void Presented(Clock source, const viz::FrameTimingDetails& details) {
++    const auto stamp = details.presentation_feedback.timestamp;
++    if (stamp <= last_shown_ || stamp < source)
++      return;
++    if (!last_shown_.is_null()) {
++      if (intervals_.size() >= 4096) {
++        intervals_.clear();
++        ages_.clear();
++      }
++      intervals_.push_back((stamp - last_shown_).InMillisecondsF());
++      ages_.push_back((stamp - source).InMillisecondsF());
++    }
++    last_shown_ = stamp;
++    ++shown_;
++  }
++  void Stop() {
++    capture_.Stop();
++    weak_.InvalidateWeakPtrs();
++    layer_.reset();
++    image_ = gfx::ImageSkia();
++    worker_.Reset();
++    Observe(nullptr);
++  }
++  void WebContentsDestroyed() override { Stop(); }
++  void PrimaryPageChanged(content::Page&) override { Stop(); }
++  void OnVisibilityChanged(content::Visibility visibility) override {
++    if (visibility != content::Visibility::VISIBLE)
++      Stop();
++  }
++  void Capture() {
++    if (!Eligible(web_contents())) {
++      Stop();
++      return;
++    }
++    if (!changed_.is_null() &&
++        Clock::Now() - changed_ > base::Milliseconds(220))
++      layer_.reset();
++    if (busy_)
++      return;
++    busy_ = true;
++    auto* view = web_contents()->GetRenderWidgetHostView();
++    const gfx::Size size = view->GetViewBounds().size();
++    if (size.IsEmpty() || size != bounds_) {
++      bounds_ = size;
++      resize_ = Clock::Now();
++      layer_.reset();
++      busy_ = false;
++      return;
++    }
++    if (Clock::Now() - resize_ < base::Milliseconds(125)) {
++      busy_ = false;
++      return;
++    }
++    view->CopyFromSurface(
++        gfx::Rect(), size, base::Milliseconds(150),
++        base::BindPostTaskToCurrentDefault(base::BindOnce(
++            &Overlay::Copied, weak_.GetWeakPtr(), Clock::Now())));
++  }
++  void Copied(Clock time, const content::CopyFromSurfaceResult& result) {
++    if (!Eligible(web_contents())) {
++      Stop();
++      return;
++    }
++    if (!result.has_value()) {
++      busy_ = false;
++      layer_.reset();
++      if (++missed_ >= 6)
++        Stop();
++      return;
++    }
++    missed_ = 0;
++    worker_.AsyncCall(&Worker::Push)
++        .WithArgs(result.value().bitmap, time)
++        .Then(base::BindOnce(&Overlay::Ready, weak_.GetWeakPtr(), time));
++  }
++  void Ready(Clock time, Batch batch) {
++    busy_ = false;
++    if (batch.failed || !Eligible(web_contents())) {
++      Stop();
++      return;
++    }
++    if (!batch.changed)
++      return;
++    if (started_.is_null()) {
++      started_ = Clock::Now();
++      return;
++    }
++    ++sources_;
++    for (const auto& output : batch.frames) {
++      if (output.phase > 0)
++        ++generated_;
++    }
++    changed_ = time;
++    if (batch.frames.empty() ||
++        (Clock::Now() - time).InMillisecondsF() > batch.dt) {
++      layer_.reset();
++      return;
++    }
++    for (auto& output : batch.frames) {
++      auto due = time + base::Milliseconds(12 + batch.dt * output.phase);
++      base::SequencedTaskRunner::GetCurrentDefault()->PostDelayedTask(
++          FROM_HERE,
++          base::BindOnce(&Overlay::Present, weak_.GetWeakPtr(), time, batch.dt,
++                         std::move(output)),
++          std::max(base::TimeDelta(), due - Clock::Now()));
++    }
++  }
++  void Present(Clock time, double dt, Output output) {
++    if (time < latest_draw_ || !Eligible(web_contents()))
++      return;
++    latest_draw_ = time;
++    auto* window = web_contents()->GetRenderWidgetHostView()->GetNativeView();
++    if (!window || !window->layer() ||
++        window->bounds().size() !=
++            gfx::Size(output.image.width(), output.image.height())) {
++      layer_.reset();
++      return;
++    }
++    if (!layer_ || layer_->parent() != window->layer()) {
++      layer_ = std::make_unique<ui::LayerTextured>();
++      layer_->set_delegate(this);
++      window->layer()->Add(layer_.get());
++    }
++    image_ = gfx::ImageSkia::CreateFrom1xBitmap(output.image);
++    layer_->SetBounds(gfx::Rect(window->bounds().size()));
++    layer_->SchedulePaint(gfx::Rect(layer_->size()));
++    if (auto* compositor = layer_->GetCompositor()) {
++      compositor->RequestSuccessfulPresentationTimeForNextFrame(
++          base::BindOnce(&Overlay::Presented, weak_.GetWeakPtr(),
++                         time - base::Milliseconds(dt * (1 - output.phase))));
++    }
++    ++draws_;
++    if (output.phase > 0) {
++      ++mids_;
++      if (output.gpu_ms >= 0) {
++        ++gpu_samples_;
++        gpu_sum_ += output.gpu_ms;
++      }
++    }
++  }
++  void OnPaintLayer(const ui::PaintContext& context) override {
++    ui::PaintRecorder recorder(context, layer_->size());
++    recorder.canvas()->DrawImageInt(image_, 0, 0);
++  }
++  void OnDeviceScaleFactorChanged(float, float) override {}
++  base::SequenceBound<Worker> worker_;
++  base::RepeatingTimer capture_;
++  Clock started_, changed_, last_shown_, resize_, latest_draw_;
++  gfx::Size bounds_;
++  int missed_ = 0;
++  std::vector<double> intervals_, ages_;
++  int generated_ = 0, shown_ = 0;
++  bool busy_ = false;
++  int sources_ = 0, mids_ = 0, draws_ = 0, gpu_samples_ = 0;
++  double gpu_sum_ = 0;
++  gfx::ImageSkia image_;
++  std::unique_ptr<ui::LayerTextured> layer_;
++  base::WeakPtrFactory<Overlay> weak_{this};
++};
++}  // namespace
++std::unique_ptr<Presentation> Start(content::WebContents* tab, Mode mode) {
++  if (!Eligible(tab) || mode == Mode::kOff)
++    return nullptr;
++  return std::make_unique<Overlay>(tab, mode);
++}
++}  // namespace khas
+diff --git a/browser/ui/webui/ai_chat/khas/presentation.h b/browser/ui/webui/ai_chat/khas/presentation.h
+new file mode 100644
+index 000000000..330763f0b
+--- /dev/null
++++ b/browser/ui/webui/ai_chat/khas/presentation.h
+@@ -0,0 +1,16 @@
++#pragma once
++#include <memory>
++#include <string>
++#include "cadence.h"
++namespace content {
++class WebContents;
++}
++namespace khas {
++class Presentation {
++ public:
++  virtual ~Presentation() = default;
++  virtual std::string Status(content::WebContents* tab) const = 0;
++};
++bool Eligible(content::WebContents* tab);
++std::unique_ptr<Presentation> Start(content::WebContents* tab, Mode mode);
++}  // namespace khas
+diff --git a/chromium_src/chrome/browser/ui/accelerator_table.cc b/chromium_src/chrome/browser/ui/accelerator_table.cc
+index 60e132402..a63c21227 100644
+--- a/chromium_src/chrome/browser/ui/accelerator_table.cc
++++ b/chromium_src/chrome/browser/ui/accelerator_table.cc
+@@ -14,6 +14,9 @@
+ namespace {
+ 
+ constexpr AcceleratorMapping kBraveAcceleratorMap[] = {
++#if BUILDFLAG(IS_WIN)
++    {ui::VKEY_K, ui::EF_CONTROL_DOWN | ui::EF_SHIFT_DOWN, IDC_TOGGLE_AI_CHAT},
++#endif
+     // Ctr+Shift+S (Cmd+Shift+S on Mac)
+     {ui::VKEY_S, ui::EF_PLATFORM_ACCELERATOR | ui::EF_SHIFT_DOWN,
+      IDC_SHARING_HUB_SCREENSHOT},
+diff --git a/chromium_src/chrome/install_static/chromium_install_modes.h b/chromium_src/chrome/install_static/chromium_install_modes.h
+index 9b79775fa..b988c500c 100644
+--- a/chromium_src/chrome/install_static/chromium_install_modes.h
++++ b/chromium_src/chrome/install_static/chromium_install_modes.h
+@@ -38,7 +38,7 @@ inline constexpr wchar_t kProductPathName[] = L"Brave-Browser";
+ #else
+ // If you change this, then you also need to change occurrences of this string
+ // in mini_installer_constants.cc.
+-inline constexpr wchar_t kProductPathName[] = L"Brave-Browser-Development";
++inline constexpr wchar_t kProductPathName[] = L"KHAS-Browser-Development";
+ #endif
+ 
+ // The brand-specific safe browsing client name.
+@@ -465,15 +465,15 @@ inline constexpr auto kInstallModes = std::to_array<InstallConstants>({
+         .logo_suffix = L"",  // No logo suffix for the primary install mode.
+         .app_guid =
+             L"",  // Empty app_guid since no integraion with Brave Update.
+-        .base_app_name = L"Brave Development",     // A distinct base_app_name.
+-        .base_app_id = L"BraveDevelopment",        // A distinct base_app_id.
+-        .browser_prog_id_prefix = L"BraveDevHTM",  // Browser ProgID prefix.
++        .base_app_name = L"KHAS Browser",     // A distinct base_app_name.
++        .base_app_id = L"KHASBrowserDev",        // A distinct base_app_id.
++        .browser_prog_id_prefix = L"KHASDevHTM",  // Browser ProgID prefix.
+         .browser_prog_id_description =
+-            L"Brave Development HTML Document",  // Browser ProgID description.
+-        .direct_launch_url_scheme = "brave-browser-development",
+-        .pdf_prog_id_prefix = L"BraveDevPDF",  // PDF ProgID prefix.
++            L"KHAS Browser HTML Document",  // Browser ProgID description.
++        .direct_launch_url_scheme = "khas-browser-development",
++        .pdf_prog_id_prefix = L"KHASDevPDF",  // PDF ProgID prefix.
+         .pdf_prog_id_description =
+-            L"Brave Development PDF Document",  // PDF ProgID description.
++            L"KHAS Browser PDF Document",  // PDF ProgID description.
+         .active_setup_guid =
+             L"{D6527C63-5CDD-4EF3-9299-1504E17CBD18}",  // Active Setup GUID.
+         .toast_activator_clsid = {0xeb41c6e8,
+diff --git a/components/ai_chat/core/common/mojom/ai_chat.mojom b/components/ai_chat/core/common/mojom/ai_chat.mojom
+index d26c22d84..707c30eae 100644
+--- a/components/ai_chat/core/common/mojom/ai_chat.mojom
++++ b/components/ai_chat/core/common/mojom/ai_chat.mojom
+@@ -254,6 +254,9 @@ interface ServiceObserver {
+ // Browser-side handler for general AI Chat UI functions, implemented
+ // per-platform
+ interface AIChatUIHandler {
++  // Local, user-initiated only. Never accepts a URL, tab id or script.
++  KhasPlayback(string action) => (string report);
++
+   // Open various external links or dialogs depending on the platform
+   OpenAIChatSettings();
+ 
+diff --git a/components/ai_chat/resources/page/api/ai_chat_api.ts b/components/ai_chat/resources/page/api/ai_chat_api.ts
+index 9f99bd621..186e9885d 100644
+--- a/components/ai_chat/resources/page/api/ai_chat_api.ts
++++ b/components/ai_chat/resources/page/api/ai_chat_api.ts
+@@ -171,6 +171,7 @@ export default function createAIChatApi(
+       >,
+       uiHandler: uiHandler as Pick<
+         Mojom.AIChatUIHandlerInterface,
++        | 'khasPlayback'
+         | VoidMethodKeys<Mojom.AIChatUIHandlerInterface>
+         | `processTextFile`
+         | `processImageFile`
+diff --git a/components/ai_chat/resources/page/api/mock_interfaces.ts b/components/ai_chat/resources/page/api/mock_interfaces.ts
+index c49808677..bced220c1 100644
+--- a/components/ai_chat/resources/page/api/mock_interfaces.ts
++++ b/components/ai_chat/resources/page/api/mock_interfaces.ts
+@@ -268,6 +268,7 @@ export function createMockUIHandler(
+     associateUrlContent: () => {},
+     disassociateContent: () => {},
+     openAIChatAgentProfile: () => {},
++    khasPlayback: async () => ({ report: 'Unavailable' }),
+     showSoftKeyboard: () => {},
+ 
+     // Apply overrides
+diff --git a/components/ai_chat/resources/page/components/input_box/index.tsx b/components/ai_chat/resources/page/components/input_box/index.tsx
+index 4252d8579..847fe63e4 100644
+--- a/components/ai_chat/resources/page/components/input_box/index.tsx
++++ b/components/ai_chat/resources/page/components/input_box/index.tsx
+@@ -193,6 +193,26 @@ function AttachmentChips(props: {
+ const InputBox = React.forwardRef<InputBoxHandle, InputBoxProps>(
+   function InputBox(props, ref) {
+     const aiChatContext = useAIChat()
++    const [khasReport, setKhasReport] = React.useState('')
++    const runKhas = async (action: string) => {
++      try {
++        const { report } = await aiChatContext.api.uiHandler.khasPlayback(action)
++        setKhasReport(report)
++      } catch {
++        setKhasReport('Panel bağlantısı kapandı')
++      }
++    }
++    const localCommand = () => {
++      const text = stringifyContent(props.context.inputText).trim()
++      if (text === 'Bu sekmede 30 FPS anime modunu aç'
++        || text === 'Bu sekmedeki oynatma performansını açıkla') {
++        props.context.setInputText([])
++        void runKhas(text.endsWith('aç') ? text : 'status')
++        return true
++      }
++      return false
++    }
++
+     const conversationContext = useConversation()
+     const conversationState = useConversationState()
+     const querySubmitted = React.useRef(false)
+@@ -215,6 +235,7 @@ const InputBox = React.forwardRef<InputBoxHandle, InputBoxProps>(
+     }))
+ 
+     const handleSubmit = () => {
++      if (localCommand()) return
+       querySubmitted.current = true
+       props.context.submitInputTextToAPI()
+     }
+@@ -228,8 +249,14 @@ const InputBox = React.forwardRef<InputBoxHandle, InputBoxProps>(
+     }
+ 
+     const handleOnKeyDown = (e: React.KeyboardEvent) => {
++      if (e.target instanceof Element && e.target.closest('details')) return
++
+       if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) {
+         if (!e.repeat) {
++          if (localCommand()) {
++            e.preventDefault()
++            return
++          }
+           props.context.submitInputTextToAPI()
+         }
+ 
+@@ -324,6 +351,31 @@ const InputBox = React.forwardRef<InputBoxHandle, InputBoxProps>(
+         className={styles.form}
+         onKeyDownCapture={handleOnKeyDown}
+       >
++        <details onKeyDown={(e) => e.stopPropagation()}>
++          <summary style={{cursor:'pointer', fontWeight:600, padding:'6px'}}>KHAS Engine · Etkin sekme</summary>
++          <div style={{display:'flex',flexWrap:'wrap',gap:'5px',margin:'8px 0'}}>
++            {[
++              ['off', 'Kapat'], ['double', '2×'], ['anime30', 'Anime 30 FPS'],
++              ['adaptive', 'Adaptif'], ['status', 'Performans'],
++            ].map(([action, title]) => (
++              <button type='button' key={action}
++                style={{border:0,borderRadius:'8px',background:'#11695f',color:'white',cursor:'pointer',padding:'6px 9px'}}
++                onClick={() => void runKhas(action)}>{title}</button>
++            ))}
++          </div>
++          <input aria-label='KHAS AI yerel komut' placeholder='KHAS AI · Yerel komut ↵'
++            style={{width:'100%',boxSizing:'border-box',padding:'7px',borderRadius:'6px',marginBottom:'6px'}}
++            onKeyDown={(e) => {
++              if (e.key !== 'Enter') return
++              e.preventDefault()
++              const text = e.currentTarget.value.trim()
++              if (text === 'Bu sekmede 30 FPS anime modunu aç') void runKhas(text)
++              else if (text === 'Bu sekmedeki oynatma performansını açıkla') void runKhas('status')
++              else setKhasReport('Komut tanınmadı')
++              e.currentTarget.value = ''
++            }} />
++          <output style={{display:'block',fontSize:'13px',lineHeight:1.45}} aria-live='polite'>{khasReport}</output>
++        </details>
+         {isContentAgentOn && !props.conversationStarted && (
+           <div className={styles.contentAgentWarning}>
+             <div className={styles.contentAgentWarningIcon}>
+diff --git a/ios/browser/ui/webui/ai_chat/ai_chat_ui_page_handler.h b/ios/browser/ui/webui/ai_chat/ai_chat_ui_page_handler.h
+index 52d4f5fd4..9c24c4fd2 100644
+--- a/ios/browser/ui/webui/ai_chat/ai_chat_ui_page_handler.h
++++ b/ios/browser/ui/webui/ai_chat/ai_chat_ui_page_handler.h
+@@ -58,6 +58,8 @@ class AIChatUIPageHandler : public mojom::AIChatUIHandler,
+   void RefreshPremiumSession() override;
+   void ManagePremium() override;
+   void HandleVoiceRecognition(const std::string& conversation_uuid) override;
++  void KhasPlayback(const std::string& action,
++                    KhasPlaybackCallback callback) override;
+   void ShowSoftKeyboard() override;
+   void ProcessImageFile(const std::vector<uint8_t>& file_data,
+                         const std::string& filename,
+diff --git a/ios/browser/ui/webui/ai_chat/ai_chat_ui_page_handler.mm b/ios/browser/ui/webui/ai_chat/ai_chat_ui_page_handler.mm
+index 573ef961e..9f0451087 100644
+--- a/ios/browser/ui/webui/ai_chat/ai_chat_ui_page_handler.mm
++++ b/ios/browser/ui/webui/ai_chat/ai_chat_ui_page_handler.mm
+@@ -159,6 +159,11 @@ void AIChatUIPageHandler::SubmitVoiceQuery(const std::string& conversation_uuid,
+   conversation->SubmitHumanConversationEntry(std::move(turn));
+ }
+ 
++void AIChatUIPageHandler::KhasPlayback(const std::string&,
++                                       KhasPlaybackCallback callback) {
++  std::move(callback).Run("Unavailable");
++}
++
+ void AIChatUIPageHandler::ShowSoftKeyboard() {}
+ 
+ void AIChatUIPageHandler::ProcessImageFile(
